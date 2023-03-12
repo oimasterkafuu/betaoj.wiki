@@ -1,0 +1,1 @@
+Powered by [BetaOJ](https://github.com/oimasterakioi/betaoj).
